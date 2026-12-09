@@ -1,4 +1,6 @@
 
 # Sentry Config File
 .env.sentry-build-plugin
+# macOS system files
 .DS_Store
+**/.DS_Store
